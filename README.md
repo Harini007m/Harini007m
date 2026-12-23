@@ -109,7 +109,7 @@
 
 <br>
 
-## GitHub Analytics
+<!-- ## GitHub Analytics
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=harini007m&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2E9EF7&icon_color=2E9EF7&text_color=FFFFFF"/>
@@ -118,7 +118,7 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=harini007m&theme=tokyonight&hide_border=true&background=0D1117&ring=2E9EF7&fire=2E9EF7&currStreakLabel=2E9EF7" alt="GitHub Streak" />
-</div>
+</div> -->
 
 <!-- <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=harini007m&bg_color=0D1117&color=2E9EF7&line=2E9EF7&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
